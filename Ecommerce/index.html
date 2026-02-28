@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guna Store | Smart Categories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="#" class="logo">Guna's Ecommerce</a>
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <select id="categoryFilter">
+                <option value="all">All Departments</option>
+            </select>
+        </div>
+        <div class="cart-wrapper" onclick="toggleCart()">
+            🛒 Cart <span id="cartCount">0</span>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="loader" style="text-align: center; padding: 50px;">📦 Loading amazing products...</div>
+        <div id="productGrid" class="grid"></div>
+    </div>
+
+    <div id="sidebar">
+        <div style="display:flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <h3>Your Cart</h3>
+            <button onclick="toggleCart()" style="border:none; background:none; font-size:25px; cursor:pointer;">&times;</button>
+        </div>
+        <div id="cartItems"></div>
+        <div style="margin-top:20px; border-top: 2px solid #eee; padding-top: 15px;">
+            <div style="display: flex; justify-content: space-between; font-size: 18px; font-weight: bold;">
+                <span>Total:</span>
+                <span id="totalPrice">$0.00</span>
+            </div>
+            <button class="btn-add" style="margin-top:15px;">Proceed to Checkout</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+
+</body>
+
+</html>
